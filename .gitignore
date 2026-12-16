@@ -1,0 +1,28 @@
+# Derleme çıktıları
+build/
+dist/
+out/
+
+# IDE ayarları
+.vs/
+.vscode/
+.idea/
+CMakeUserPresets.json
+*.user
+
+# İşletim sistemi kalıntıları
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Yerel arac yapilandirmasi (depoya girmez)
+.opencode/
+graphify-out/
+AGENTS.md
+.freebuff/
+.cloud-attachments/
+
+# Yerel oturum kayitlari ve ic notlar (public depoya girmez)
+logs/
+docs/AI-DURUM.md
+docs/KARAR-GUNLUGU.md
